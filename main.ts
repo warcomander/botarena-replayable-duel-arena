@@ -1,11 +1,11 @@
 // BotArena entry program (Node 22, standard library only).
 //
-// The app itself is the static site under game/ — plain HTML, CSS and ES
-// modules that run in desktop Chrome with no build step and no network
-// request. This program hands it in: it copies game/ and screenshots/ beside
-// this file into /output and writes /output/dossier.json with make.fun's
-// vendored game library, unchanged, under the scorer's caps. Running it twice
-// writes the same bytes both times.
+// The app is the static site under game/ — plain HTML, CSS and ES modules
+// that open in desktop Chrome with no build step and no network request.
+// This program hands it in: it copies game/ and screenshots/ into /output
+// and writes /output/dossier.json with make.fun's vendored game library,
+// unchanged, under the scorer's caps. Running it twice writes the same
+// bytes both times.
 //
 // Local check:  mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
